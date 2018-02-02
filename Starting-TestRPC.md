@@ -1,0 +1,1 @@
+To start testRPC locally, assuming it's [installed](https://www.npmjs.com/package/truffle-testrpc), just run `testrpc` to start the server with default parameters.
